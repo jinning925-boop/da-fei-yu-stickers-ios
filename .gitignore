@@ -1,0 +1,7 @@
+build/
+Payload/
+*.ipa
+DaFeiYuStickers.xcodeproj/
+App/Stickers/
+App/Info.plist
+App/Assets.xcassets/AppIcon.appiconset/icon-1024.png
