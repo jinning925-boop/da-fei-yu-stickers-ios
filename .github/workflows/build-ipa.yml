@@ -5,9 +5,9 @@ on:
   workflow_dispatch:
 jobs:
   build:
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Decode sticker assets
         run: bash scripts/decode_assets.sh
       - name: Install XcodeGen
@@ -32,7 +32,7 @@ jobs:
           zip -qry DaFeiYuStickers-unsigned.ipa Payload
           ls -lh DaFeiYuStickers-unsigned.ipa
       - name: Upload IPA
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: DaFeiYuStickers-unsigned-ipa
           path: DaFeiYuStickers-unsigned.ipa
